@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #030712; /* Deep Slate/Black for Enterprise feel */
+  color: #f3f4f6;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+
+@media print {
+  /* Hide the entire sidebar, input workspace, and export buttons */
+  .no-print, 
+  button, 
+  textarea,
+  h1 {
+    display: none !important;
+  }
+
+  /* Force the printable container to occupy full width */
+  .pdf-print-wrapper {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}
